@@ -1,0 +1,21 @@
+{
+  "name": "frequence-app",
+  "version": "1.0.0",
+  "description": "Fréquence – API billetterie/paiements/affluence et worker de commandes (démo AZ-305)",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node src/server.js",
+    "worker": "node src/worker.js"
+  },
+  "dependencies": {
+    "@azure/cosmos": "^4.2.0",
+    "@azure/identity": "^4.5.0",
+    "@azure/keyvault-secrets": "^4.9.0",
+    "@azure/service-bus": "^7.9.5",
+    "@azure/storage-blob": "^12.26.0",
+    "express": "^4.21.2",
+    "mssql": "^11.0.1"
+  }
+}
